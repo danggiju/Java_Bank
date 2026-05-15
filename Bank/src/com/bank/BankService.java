@@ -59,7 +59,7 @@ public class BankService {
 						int loanLimit = scanner.nextInt();
 						accounts.add(new LoanAccount(accountNumber,memName,initBalance,loanLimit));
 					}
-					System.out.println("계좌 개설 완료 !");
+					System.out.println(accounts.get(accounts.size()-1).getAccountType()+" 개설 완료!");
 					break;
 				
 			case 3:

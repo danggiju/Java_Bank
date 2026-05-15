@@ -267,7 +267,7 @@ public class BankUI extends JFrame {
                     int loanLimit = Integer.parseInt(limitField.getText().trim());
                     accounts.add(new LoanAccount(accNum, owner, 0, loanLimit));
                 }
-                log("[완료] 계좌 개설! [" + accNum + "] " + owner + "님");
+                log("[완료] 계좌 개설! [" + accNum + "] " + owner + "님 (" + accounts.get(accounts.size()-1).getAccountType() + ")");
                 dialog.dispose();
             } catch (NumberFormatException ex) {
                 warn("숫자를 올바르게 입력해주세요.");
